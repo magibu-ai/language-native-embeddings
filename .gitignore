@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Training outputs and large artifacts
+checkpoints/
+outputs/
+runs/
+wandb/
+mlruns/
+models/
+artifacts/
+
+# Local data
+data/raw/
+data/interim/
+data/processed/
+*.parquet
+*.arrow
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# OS and editor
+.DS_Store
+.idea/
+.vscode/
